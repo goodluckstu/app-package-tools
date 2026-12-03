@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "project": "/path/to/project",
+  "output": "./output",
+  "migration": {
+    "include": [
+      "src/**/*.ts"
+    ],
+    "exclude": [
+      "src/vendor/**",
+      "src/sdk/**"
+    ],
+    "names": {
+      "enabled": true,
+      "select": "all",
+      "rules": [
+        {
+          "match": "hsm_*",
+          "replace": "$1"
+        }
+      ],
+      "case": "pascal",
+      "prefix": "App",
+      "suffix": "",
+      "dedupeAffixes": true
+    },
+    "uuid": {
+      "mode": "keep"
+    },
+    "properties": {
+      "enabled": true,
+      "select": "all",
+      "serializedOnly": false,
+      "classes": [
+        "*"
+      ],
+      "members": [
+        "*"
+      ],
+      "excludeMembers": [],
+      "serverContracts": [],
+      "rules": [],
+      "case": "pascal",
+      "prefix": "app",
+      "suffix": "",
+      "dedupeAffixes": true,
+      "byVisibility": {
+        "private": {
+          "case": "preserve",
+          "prefix": "_"
+        }
+      }
+    },
+    "methods": {
+      "enabled": true,
+      "select": "all",
+      "classes": [
+        "*"
+      ],
+      "members": [
+        "*"
+      ],
+      "excludeMembers": [],
+      "rules": [],
+      "case": "pascal",
+      "prefix": "app",
+      "suffix": "",
+      "dedupeAffixes": true,
+      "byVisibility": {
+        "private": {
+          "case": "preserve",
+          "prefix": "_"
+        }
+      }
+    },
+    "references": [
+      "src/**",
+      "types/**/*.d.ts"
+    ]
+  }
+}

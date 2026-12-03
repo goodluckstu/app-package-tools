@@ -1,0 +1,5 @@
+node_modules/
+output/
+*.local.json
+__pycache__/
+*.pyc

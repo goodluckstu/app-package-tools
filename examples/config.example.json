@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "output": "./output",
+  "comparison": {
+    "left": {
+      "file": "/path/to/target.ipa"
+    },
+    "right": {
+      "file": "/path/to/reference.apk"
+    },
+    "native": true,
+    "nativePairs": {},
+    "maxFileBytes": 268435456,
+    "maxTotalBytes": 2147483648
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "app-package-tools",
+  "version": "0.2.0",
+  "description": "Inspect, extract and compare APK/IPA packages, with TypeScript source migration and optional Cocos analysis.",
+  "type": "module",
+  "bin": {
+    "app-package": "cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.18",
+    "python": ">=3.9"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "typescript": "6.0.3"
+  },
+  "license": "UNLICENSED"
+}

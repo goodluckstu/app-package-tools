@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "project": "/path/to/cocos-project",
+  "output": "./output",
+  "comparison": {
+    "left": {
+      "file": "/path/to/target.apk"
+    },
+    "right": {
+      "file": "/path/to/reference.apk"
+    },
+    "native": true,
+    "nativePairs": {},
+    "maxFileBytes": 268435456,
+    "maxTotalBytes": 2147483648
+  },
+  "migration": {
+    "referenceSide": "right",
+    "include": [
+      "assets/**/*.ts"
+    ],
+    "exclude": [
+      "assets/third-party/**",
+      "assets/sdk/**"
+    ],
+    "names": {
+      "enabled": true,
+      "select": "shared",
+      "rules": [
+        {
+          "match": "hsm_*",
+          "replace": "$1"
+        },
+        {
+          "match": "*_hsm_*",
+          "replace": "$1_$2",
+          "repeat": true
+        },
+        {
+          "match": "*_hsm",
+          "replace": "$1"
+        }
+      ],
+      "case": "pascal",
+      "prefix": "Card",
+      "suffix": "",
+      "dedupeAffixes": true
+    },
+    "uuid": {
+      "mode": "shared",
+      "namespace": "347fab01-ccf4-4a60-8ef6-14cb6abfc561"
+    },
+    "scriptMappings": [],
+    "properties": {
+      "enabled": false,
+      "select": "identical",
+      "serializedOnly": true,
+      "classes": [
+        "*"
+      ],
+      "members": [
+        "l_*",
+        "s_*",
+        "b_*"
+      ],
+      "excludeMembers": [],
+      "serverContracts": [],
+      "rules": [
+        {
+          "match": "l_*",
+          "replace": "card_label_$1"
+        },
+        {
+          "match": "s_*",
+          "replace": "card_sprite_$1"
+        },
+        {
+          "match": "b_*",
+          "replace": "card_button_$1"
+        }
+      ],
+      "case": "camel",
+      "prefix": "",
+      "suffix": "",
+      "dedupeAffixes": true
+    },
+    "methods": {
+      "enabled": false,
+      "select": "all",
+      "classes": [
+        "*"
+      ],
+      "members": [
+        "*"
+      ],
+      "excludeMembers": [],
+      "rules": [],
+      "case": "preserve",
+      "prefix": "",
+      "suffix": "",
+      "dedupeAffixes": true
+    },
+    "opaqueClassStrings": []
+  },
+  "audit": {
+    "categories": [
+      "game-image"
+    ],
+    "exclude": [],
+    "bundleAliases": {
+      "resources": "resources",
+      "hall": "hall",
+      "res": "res",
+      "game": "game"
+    }
+  },
+  "cleanup": {
+    "select": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "project": "/path/to/cocos-project",
+  "output": "./output",
+  "migration": {
+    "include": ["assets/**/*.ts"],
+    "exclude": ["assets/third-party/**", "assets/sdk/**"],
+    "names": { "enabled": false, "select": "all" },
+    "uuid": { "mode": "keep" },
+    "scriptMappings": [],
+    "properties": {
+      "enabled": true,
+      "select": "identical",
+      "serializedOnly": false,
+      "classes": ["*"],
+      "members": ["*"],
+      "excludeMembers": [],
+      "serverContracts": [
+        { "baseClasses": ["hsm_Model"], "members": ["*"] }
+      ],
+      "rules": [],
+      "case": "preserve",
+      "prefix": "",
+      "suffix": "",
+      "dedupeAffixes": true,
+      "byVisibility": {
+        "public": { "case": "preserve", "prefix": "card", "suffix": "" },
+        "private": { "case": "preserve", "prefix": "_", "suffix": "" },
+        "protected": { "case": "preserve", "prefix": "", "suffix": "_" }
+      }
+    }
+  }
+}
